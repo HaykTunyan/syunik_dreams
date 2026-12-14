@@ -199,7 +199,6 @@ export default function InteractiveMap({ locations: locationsProp }: Interactive
    * 
    */
 
-
   const t = useTranslations("map");
   const token = getMapboxToken();
   const containerRef = useRef<HTMLDivElement>(null);
