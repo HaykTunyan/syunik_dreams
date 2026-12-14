@@ -10,12 +10,12 @@ import dynamic from "next/dynamic";
 
 import CityStatsCard from "./CityStatsCard";
 import CityAttractionsCarousel from "@/components/CityAttractionsCarousel";
-import SisianHotels from "@/components/SisianHotels";
-import QajaranHotels from "@/components/QajaranHotels";
-import MeghriHotels from "@/components/MeghriHotels";
-import GorisHotels from "@/components/GorisHotels";
-import AgarakHotels from "@/components/AgarakHotels";
-import KapanHotels from "@/components/KapanHotels";
+import SisianHotels from "@/components/hotels/SisianHotels";
+import QajaranHotels from "@/components/hotels/QajaranHotels";
+import MeghriHotels from "@/components/hotels/MeghriHotels";
+import GorisHotels from "@/components/hotels/GorisHotels";
+import AgarakHotels from "@/components/hotels/AgarakHotels";
+import KapanHotels from "@/components/hotels/KapanHotels";
 
 import { useVapi } from "@/hooks/useVapi";
 import VoiceAssistantWidget from "@/components/VoiceAssistantWidget";

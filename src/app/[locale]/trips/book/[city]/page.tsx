@@ -7,6 +7,11 @@ export async function generateMetadata({
 }: {
     params: Promise<{ locale: string; city: string }>;
 }): Promise<Metadata> {
+    /**
+     *
+     * Generate meta tags for the booking page
+     */
+
     const { locale, city } = await params;
     const t = await getTranslations({ locale, namespace: 'trips' });
     const cityLabel = t(city);

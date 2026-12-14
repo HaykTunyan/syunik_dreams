@@ -17,7 +17,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
      * @returns a promise that resolves to the metadata of the attraction
      */
 
-
     const { locale, id } = await params;
     const t = await getTranslations({ locale, namespace: 'trips' });
 

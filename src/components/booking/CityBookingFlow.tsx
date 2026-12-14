@@ -2,12 +2,12 @@
 
 import { useState } from 'react';
 import DateRangePicker from '@/components/DateRangePicker';
-import KapanHotels from '@/components/KapanHotels';
-import GorisHotels from '@/components/GorisHotels';
-import SisianHotels from '@/components/SisianHotels';
-import AgarakHotels from '@/components/AgarakHotels';
-import MeghriHotels from '@/components/MeghriHotels';
-import QajaranHotels from '@/components/QajaranHotels';
+import KapanHotels from '@/components/hotels/KapanHotels';
+import GorisHotels from '@/components/hotels/GorisHotels';
+import SisianHotels from '@/components/hotels/SisianHotels';
+import AgarakHotels from '@/components/hotels/AgarakHotels';
+import MeghriHotels from '@/components/hotels/MeghriHotels';
+import QajaranHotels from '@/components/hotels/QajaranHotels';
 import { useTranslations } from 'next-intl';
 
 interface CityBookingFlowProps {
